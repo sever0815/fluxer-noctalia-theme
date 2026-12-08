@@ -39,8 +39,8 @@ Root access is not required. The script does not modify `/opt/fluxer` and does n
 2. Clone the repository and run the installer:
 
    ```bash
-   git clone <REPOSITORY-URL> fluxer-noctalia
-   cd fluxer-noctalia
+   git clone https://github.com/sever0815/fluxer-noctalia-theme.git
+   cd fluxer-noctalia-theme
    ./install.sh
    ```
 
@@ -322,10 +322,9 @@ noctalia msg config-reload
 | --- | --- |
 | `install.sh` | Installs, removes, and connects the theme. |
 | `theme-template.css` | CSS template with Noctalia colour placeholders. |
-| `patchThemeLoader.sh` | Legacy `app.asar` patcher. No longer used. |
-| `themeLoader.js` | Legacy theme loader. No longer used. |
+| `README.md` | Installation and usage instructions. |
 
-The old `patchThemeLoader.sh` and `themeLoader.js` can be deleted: the current approach uses Fluxer's native theme folders and does not require modifying application files.
+The integration uses Fluxer's native theme folders and does not require patching `app.asar` or modifying any application files.
 
 ## Compatibility
 

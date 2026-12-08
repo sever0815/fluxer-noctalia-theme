@@ -317,7 +317,7 @@ try:
         "id": theme_id,
         "name": "Noctalia",
         "description": "Colors generated automatically by Noctalia",
-        "author": "fluxer-noctalia",
+        "author": "sever0815",
         "version": "1.0.0",
         "tags": ["noctalia", "dynamic"],
         "css": css,
